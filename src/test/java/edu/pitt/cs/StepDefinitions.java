@@ -66,6 +66,11 @@ public class StepDefinitions {
 //		fail();
 	}
 
+	@Then("the return is successful")
+	public void theReturnIssuccessful() {
+		// TODO: Implement.  The rent is successful if rentCat returns true.
+	}
+
 	@Then("the return is unsuccessful")
 	public void theReturnIsUnsuccessful() {
 		// TODO: Implement.  The rent is successful if rentCat returns true.
