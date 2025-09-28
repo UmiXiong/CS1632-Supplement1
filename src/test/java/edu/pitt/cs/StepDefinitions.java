@@ -12,7 +12,6 @@ public class StepDefinitions {
 	
 	// TODO: Add more member variables and methods as necessary
 
-	private boolean state;
 
 	@Given("a rent-a-cat facility")
 	public void aRentACatFacility() {
@@ -45,7 +44,6 @@ public class StepDefinitions {
 	@When("I return cat number {int}")
 	public void iReturnCatNumber(Integer id) {
 		// Write code here that turns the phrase above into concrete actions
-		if(r==null)
 		r.returnCat(id);
 	}
 	

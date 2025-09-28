@@ -28,7 +28,7 @@ public class RentACatImpl implements RentACat {
 				}
 				else{
 					System.out.println(cat.getName()+" is already here!");
-					cat.returnCat();
+//					cat.returnCat();
 					return false;
 				}
 			}
